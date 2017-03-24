@@ -42,6 +42,8 @@ When this file is successfully executed, open the link in the browser and access
 
 When a user logs into the application, home page also runs on the same server and looks like
 
+
+
 Sample JSON response for the created REST service
 
 
