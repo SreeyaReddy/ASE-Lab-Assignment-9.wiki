@@ -17,9 +17,13 @@ Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
 
 ## API's Used 
 
-### Social Login:Google API
+### Social Login:
 
-### Mash Up: Foursquare API and Openweathermap API
+Google API
+
+### Mash Up: 
+
+Foursquare API and Openweathermap API
 
 ## Screenshots
 
@@ -49,11 +53,11 @@ Sample JSON response for the created REST service
 
 On integrating the results into the application, the results are shown as
 
-Search functionality displaying McD in Kansas City
+Search functionality displaying **McD** in Kansas City
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/first%20result.PNG)
 
-Similar search functionality for searching ChaiShai in Kansas City
+Similar search functionality for searching **ChaiShai** in Kansas City
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/second%20result.PNG)
 
