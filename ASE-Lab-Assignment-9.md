@@ -9,7 +9,7 @@ Using Node.js Express Framework, the below tasks are achieved.
 3. Try to use a different web service and create some good use case
 4. Application should have good UI/UX.
 
-The API's which are used for Mash up are 
+The API's which are used for Mash up are Foursquare API and Openweathermap API.
 
 ## Software/Tools Used
 
@@ -17,38 +17,33 @@ Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
 
 ## API's Used 
 
-### Social Login: Oauth,Google API,Facebook API
+### Social Login:Google API
 
-### Mash Up: Barcode API ,Face Detection API, Alchemy API
+### Mash Up: Foursquare API and Openweathermap API
 
-## Application Description
+## Screenshots
 
-The application is about creating Private REST Service using Mash up of three public services i.e. Alchemy API,Barcode API and Face Detection API. In **server.js** server is created using **http.CreateServer** and listen for requests. Request is came from browser and response is sent back to same browser. In **client.js** start 'html' (**path: '/index.html'**) file is given and the callback response is handled (**var req = http.request(options, callback);**) 
+Below are the screen shots which describe the above given task:
 
-## Web Application Pages
+Initially, we need to start the server by using right click on the server.js file and click on run file
 
-### Login Page:
 
-This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like GooglePlus and Facebook.
+Once the server is started, we will run the client.js file same as above
 
-### Oauth Social Logins:
 
-In the Login Page on clicking Google Plus button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
+When this file is successfully executed, open the link in the browser and access index.html via this URL launches the application as below
 
-In the Login Page on clicking Facebook button, the facebook login page will pop-up to the user where he has to enter email id and password for successful login.
+When a user logs into the application, home page also runs on the same server and looks like
 
-### Mashup Application:(Home Page)
+Sample JSON response for the created REST service
 
-Once the user is logged in successfully he will be redirected to home page.
 
-### Barcode Scanner Page:
+On integrating the results into the application, the results are shown as
 
-Barcode scanner functionality has been developed by using Inlite API. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type,rotation etc
+Search functionality displaying Zoo in Kansas City
 
-### Face Detection Page:
 
-Face Detection functionality has been developed by using Face ++ api which takes url of the image as input and detects the number of persons in the image and also gives the information of all the persons present in the image like gender, Age, Race, Smiling value.
+Similar search functionality for searching Museums in Kansas City
 
-### Text to Speech Conversion Page:
+Similar search functionality for searching Parks in Kansas City
 
-Text to Speech conversion functionality is developed by using Alchemy api which takes text as input and converts it into audio. This audio can be played multiple times and also have an option to pause and play it again.
