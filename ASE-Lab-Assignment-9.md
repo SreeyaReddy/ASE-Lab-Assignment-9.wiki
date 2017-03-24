@@ -28,10 +28,17 @@ Below are the screen shots which describe the above given task:
 Initially, we need to start the server by using right click on the server.js file and click on run file
 
 
+
 Once the server is started, we will run the client.js file same as above
 
 
 When this file is successfully executed, open the link in the browser and access index.html via this URL launches the application as below
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/2017-03-24%20%283%29.png)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/2017-03-24%20%284%29.png)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/2017-03-24%20%281%29.png)
 
 When a user logs into the application, home page also runs on the same server and looks like
 
