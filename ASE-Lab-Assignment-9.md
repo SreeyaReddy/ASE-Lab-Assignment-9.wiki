@@ -42,7 +42,7 @@ When this file is successfully executed, open the link in the browser and access
 
 When a user logs into the application, home page also runs on the same server and looks like
 
-
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/3.PNG)
 
 Sample JSON response for the created REST service
 
@@ -51,8 +51,11 @@ On integrating the results into the application, the results are shown as
 
 Search functionality displaying Zoo in Kansas City
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/first%20result.PNG)
 
 Similar search functionality for searching Museums in Kansas City
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/second%20result.PNG)
 
 Similar search functionality for searching Parks in Kansas City
 
