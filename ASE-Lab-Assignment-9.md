@@ -31,10 +31,11 @@ Below are the screen shots which describe the above given task:
 
 Initially, we need to start the server by using right click on the server.js file and click on run file
 
-
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/ase1.PNG)
 
 Once the server is started, we will run the client.js file same as above
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment-9/blob/master/Documentation/ase2.PNG)
 
 When this file is successfully executed, open the link in the browser and access index.html via this URL launches the application as below
 
