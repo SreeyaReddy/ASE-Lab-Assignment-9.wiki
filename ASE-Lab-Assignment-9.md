@@ -9,7 +9,7 @@ Using Node.js Express Framework, the below tasks are achieved.
 3. Try to use a different web service and create some good use case
 4. Application should have good UI/UX.
 
-The API's which are used for Mash up are Foursquare API and Openweathermap API.
+The API's which are used for Mash up are **Foursquare API** and **Openweathermap API**.
 
 ## Software/Tools Used
 
